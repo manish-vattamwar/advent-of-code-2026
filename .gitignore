@@ -31,3 +31,7 @@ bin/
 
 # Advent of Code puzzle inputs
 input.txt
+
+.idea/
+*.iml
+out/
