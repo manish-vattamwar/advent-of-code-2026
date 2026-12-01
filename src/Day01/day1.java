@@ -1,11 +1,13 @@
+package Day01;
+
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.*;
 
 public class day1 {
-    static void main() throws IOException {
-        List<String> list = Files.readAllLines(Path.of("input.txt"));
+    static void main(String[] args) throws IOException {
+        List<String> list = Files.readAllLines(Path.of("src/Day01/input.txt"));
         HashMap<Integer,Integer> map = new HashMap<>();
 
         // using a hashmap to keep track of the frequencies
