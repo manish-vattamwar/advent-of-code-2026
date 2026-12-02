@@ -28,4 +28,4 @@ so `input.txt` files are gitignored. To run a solution:
 | Day | Solution | Part 1 | Part 2 | Notes |
 |-----|----------|--------|--------|-------|
 | 1   | [day1.java](src/Day01/day1.java) | ⭐ | ⭐ | HashMap for frequency counting |
- | 2 |[day2.java](src/Day02/day2.java) | ⭐|⭐|simple destination calculation|
+ | 2 |[day2.java](src/Day02/day2.java)<br/>[day2_2.java](src/Day02/day2.java) | ⭐|⭐|simple destination calculation|
