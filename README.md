@@ -29,3 +29,4 @@ so `input.txt` files are gitignored. To run a solution:
 |-----|----------|--------|--------|-------|
 | 1   | [day1.java](src/Day01/day1.java) | ⭐ | ⭐ | HashMap for frequency counting |
  | 2 |[day2.java](src/Day02/day2.java)<br/>[day2_2.java](src/Day02/day2.java) | ⭐|⭐|simple destination calculation|
+|3|[day3,java](src/Day03/day3.java)|⭐|⭐|axis and tilt based counting|
