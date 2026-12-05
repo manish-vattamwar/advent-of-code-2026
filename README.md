@@ -27,7 +27,8 @@ so `input.txt` files are gitignored. To run a solution:
 
 | Day | Solution | Part 1 | Part 2 | Notes |
 |-----|----------|--------|--------|-------|
-| 1   | [day1.java](src/Day01/day1.java) | ⭐ | ⭐ | HashMap for frequency counting |
- | 2 |[day2.java](src/Day02/day2.java)<br/>[day2_2.java](src/Day02/day2.java) | ⭐|⭐|simple destination calculation|
-|3|[day3,java](src/Day03/day3.java)|⭐|⭐|axis and tilt based counting|
-|4|[day4.java](src/Day04/day4.java)<br>[day4_1.java](src/Day04/day4_1.java)|⭐|⭐|regex matching and brute force matching|
+| 1   | [day1](src/Day01/day1.java) | ⭐ | ⭐ | HashMap for frequency counting |
+ | 2 |[part1](src/Day02/day2.java)<br/>[part2](src/Day02/day2.java) | ⭐|⭐|simple destination calculation|
+|3|[day3](src/Day03/day3.java)|⭐|⭐|axis and tilt based counting|
+|4|[part1](src/Day04/day4.java)<br>[part2](src/Day04/day4_1.java)|⭐|⭐|regex matching and brute force matching|
+|5|[part1](src/Day05/day5.java)<br>[part 2](src/Day05/day5_1.java)|⭐|⭐|recursion for part 2|
