@@ -33,5 +33,6 @@ so `input.txt` files are gitignored. To run a solution:
 |4|[part1](src/Day04/day4.java)<br>[part2](src/Day04/day4_1.java)|⭐|⭐|regex matching and brute force matching|
 |5|[part1](src/Day05/day5.java)<br>[part 2](src/Day05/day5_1.java)|⭐|⭐|recursion for part 2|
 |6|[day6](src/Day06/day6.java)|⭐||bfs from corners|
+|7|[day7](src/Day07/day7.java)|⭐|||
 |8|[day8](src/Day08/day8.java)|⭐||brute force|
 |11|[day11](src/Day11/day11.java)|⭐|||
