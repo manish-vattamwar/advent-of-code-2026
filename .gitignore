@@ -34,7 +34,7 @@ bin/
 
 # Advent of Code puzzle inputs
 input.txt
-src/Day06/temp.txt
+temp.txt
 
 .idea/
 *.iml
